@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parle & Vivre - Школа французского языка</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/hero-cinematic.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Parle <span class="logo-accent">&</span> Vivre</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Главная</a></li>
+                <li><a href="#atmosphere">Атмосфера</a></li>
+                <li><a href="#cards">Услуги</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <button class="nav-burger" id="navBurger">☰</button>
+        </div>
+    </nav>
+
+    <!-- БЛОК 1: HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Французский, который становится частью тебя</h1>
+                <h2 class="hero-subtitle">От первого слова к свободному диалогу<br>Без скучных учебников и напряжения</h2>
+                <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    Оставить заявку
+                </button>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-paris.jpg" alt="Французская атмосфера" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 2: ATMOSPHERE -->
+    
+<section class="paris-quote">
+    <img src="images/paris-balcony.jpg" alt="Paris balcony">
+
+    <div class="paris-quote-overlay">
+        <p>
+            «Французский — это не предмет.<br>
+            Это атмосфера жизни.»
+        </p>
+    </div>
+</section>
+
+
+    <!-- БЛОК 2.5: УРОВНИ ВЛАДЕНИЯ ЯЗЫКОМ -->
+    <section class="levels-section" id="levels">
+        <div class="levels-container">
+            <h2 class="section-title">Твой путь во французском</h2>
+            <div class="levels-grid">
+                <div class="level-card fi">
+                    <div class="level-emoji">🇫🇷</div>
+                    <h3>Starter</h3>
+                    <p>"Я вообще ничего не знаю"</p>
+                </div>
+
+                <div class="level-card fi">
+                    <div class="level-emoji">🥐</div>
+                    <h3>Daily French</h3>
+                    <p>"Хочу говорить в обычной жизни"</p>
+                </div>
+
+                <div class="level-card fi">
+                    <div class="level-emoji">🗣</div>
+                    <h3>Real Conversations</h3>
+                    <p>"Хочу говорить свободно с людьми"</p>
+                </div>
+
+                <div class="level-card fi">
+                    <div class="level-emoji">🎬</div>
+                    <h3>French Lifestyle</h3>
+                    <p>"Хочу понимать Францию, а не только язык"</p>
+                </div>
+
+                <div class="level-card fi">
+                    <div class="level-emoji">✈️</div>
+                    <h3>French Relocation</h3>
+                    <p>"Я переезжаю или живу во Франции"</p>
+                </div>
+
+                <div class="level-card fi">
+                    <div class="level-emoji">💎</div>
+                    <h3>Fluent & Signature</h3>
+                    <p>"Хочу звучать как свой"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 3: КАРТОЧКИ (3 услуги) -->
+    <section class="cards-section" id="cards">
+        <div class="cards-container">
+            <h2 class="section-title">Три столпа обучения</h2>
+            <div class="cards-grid">
+                <div class="card fi">
+                    <div class="card-image">
+                        <img src="images/course-lessons.jpg" alt="Уроки" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>🧠 Уроки</h3>
+                        <p>Структурированное обучение с фокусом на практику</p>
+                    </div>
+                </div>
+
+                <div class="card fi">
+                    <div class="card-image">
+                        <img src="images/course-listening.jpg" alt="Аудирование" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>👂 Аудирование</h3>
+                        <p>Развиваем слух через природные звуки языка</p>
+                    </div>
+                </div>
+
+                <div class="card fi">
+                    <div class="card-image">
+                        <img src="images/course-speaking.jpg" alt="Разговор" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>💬 Разговор</h3>
+                        <p>Естественное общение в комфортной среде</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 4: ПРЕИМУЩЕСТВА (минималистичный дизайн с номерами) -->
+    <section class="benefits-section" id="benefits">
+        <div class="benefits-container">
+            <h2 class="section-title">Почему выбирают Parle & Vivre</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card fi" data-number="01">
+                    <div class="benefit-icon">📚</div>
+                    <h3>Только живой французский</h3>
+                    <p>Никакого перевода на уроке. Только французская речь и контекст.</p>
+                </div>
+
+                <div class="benefit-card fi" data-number="02">
+                    <div class="benefit-icon">❤️</div>
+                    <h3>Преподаватели из Франции</h3>
+                    <p>Настоящие французы, которые передают культуру и живую речь.</p>
+                </div>
+
+                <div class="benefit-card fi" data-number="03">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Программа под вашу цель</h3>
+                    <p>Программа строится от вашей цели и меняется каждые 2 недели.</p>
+                </div>
+
+                <div class="benefit-card fi" data-number="04">
+                    <div class="benefit-icon">👥</div>
+                    <h3>Малые группы (макс 5)</h3>
+                    <p>Каждый говорит, каждого слышат. Персональный подход гарантирован.</p>
+                </div>
+
+                <div class="benefit-card fi" data-number="05">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Результат за 4 недели</h3>
+                    <p>Интенсивная система позволяет заметить прогресс уже через месяц.</p>
+                </div>
+
+                <div class="benefit-card fi" data-number="06">
+                    <div class="benefit-icon">🔐</div>
+                    <h3>Онлайн и офлайн</h3>
+                    <p>Выбирайте формат каждый раз. Гибкий подход к вашему расписанию.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 3.5: ПРОБНЫЙ УРОК (Premium CTA) -->
+    <section class="trial-section" id="trial">
+        <div class="trial-container">
+            <div class="trial-content fi">
+                <div class="trial-label">НАЧНИТЕ ПРЯМО СЕЙЧАС</div>
+                <h2>Бесплатный<br>пробный урок</h2>
+                <p>Не просто знакомство — полноценная сессия, после которой вы точно знаете свой уровень и маршрут обучения.</p>
+
+                <ul class="trial-features">
+                    <li>Определим уровень от A1 до C2</li>
+                    <li>Разберём цели и составим личный маршрут</li>
+                    <li>Проведём живой мини-урок без сухой теории</li>
+                    <li>Никакого давления — решите сами после</li>
+                </ul>
+
+                <div class="trial-cta">
+                    <button class="btn btn-trial" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                        Записаться бесплатно
+                    </button>
+                    <span class="trial-duration">60 минут • Онлайн или офлайн</span>
+                </div>
+            </div>
+            <div class="trial-image fi">
+                <img src="images/trial-lesson.jpg" alt="Бесплатный урок" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 4-6: JOURNEY SECTION - ГОРИЗОНТАЛЬНЫЙ FLOW БЕЗ ИЗОБРАЖЕНИЙ -->
+    <section class="journey-section-flow" id="journey">
+        <div class="journey-container">
+            <h2 class="section-title">Твой путь трансформации</h2>
+
+            <div class="journey-flow-wrapper">
+                <div class="journey-flow-container">
+                    <!-- Шаг 1 -->
+                    <div class="journey-flow-item fi">
+                        <div class="journey-circle">01</div>
+                        <h3>Ты не учишь</h3>
+                        <p>Учимся слышать ритм языка и воспринимать его живость естественным путём.</p>
+                    </div>
+
+                    <div class="journey-flow-arrow">→</div>
+
+                    <!-- Шаг 2 -->
+                    <div class="journey-flow-item fi">
+                        <div class="journey-circle">02</div>
+                        <h3>Ты в среде</h3>
+                        <p>В группе получаешь реальную практику, слушаешь разные голоса и акценты.</p>
+                    </div>
+
+                    <div class="journey-flow-arrow">→</div>
+
+                    <!-- Шаг 3 -->
+                    <div class="journey-flow-item fi">
+                        <div class="journey-circle">03</div>
+                        <h3>Ты говоришь</h3>
+                        <p>Свободно говоришь без подготовки. Результаты видны через месяц.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 7: ФИНАЛЬНЫЙ CTA -->
+    <section class="final-cta">
+        <div class="final-cta-container fi">
+            <h2>Французский начинается здесь</h2>
+            <p>Присоединяйся к тем, кто уже начал свой путь. Первый урок покажет, что всё возможно.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                Оставить заявку
+            </button>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info fi">
+                <h3>Свяжись с нами</h3>
+                <div class="contact-details">
+                    <p>📍 Nice, Promenade des Anglais, 42</p>
+                    <p>📞 +33 (0)4 92 97 00 00</p>
+                    <p>✉️ hello@parlevivre.fr</p>
+                </div>
+            </div>
+
+            <form class="contact-form fi" id="contactForm">
+                <h3>Напиши нам</h3>
+                <div class="form-group">
+                    <input type="text" placeholder="Имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Твоё сообщение" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Отправить</button>
+            </form>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Parle & Vivre. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
