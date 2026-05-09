@@ -11,6 +11,12 @@
     --border: rgba(0, 0, 0, 0.08);
     --white: #ffffff;
 
+    /* Parallax Gradient Colors (Morning → Evening in Paris) */
+    --gradient-start: #FDF8F3;   /* Morning - very light */
+    --gradient-mid: #F9E5C8;     /* Afternoon - warm beige */
+    --gradient-end: #E8A06F;     /* Evening - golden */
+    --scroll-progress: 0%;
+
     /* Typography */
     --font-serif: 'Cormorant Garamond', serif;
     --font-sans: 'Inter', sans-serif;
@@ -35,6 +41,11 @@ html[data-theme="dark"] {
     --text: #f5f1eb;
     --text-secondary: #d4cfc8;
     --border: rgba(255, 255, 255, 0.1);
+
+    /* Dark mode gradient (night in Paris) */
+    --gradient-start: #1a1613;   /* Dark morning */
+    --gradient-mid: #2a2319;     /* Dark afternoon */
+    --gradient-end: #3d332b;     /* Dark evening with copper hints */
 }
 
 * {
@@ -50,9 +61,15 @@ html {
 body {
     font-family: var(--font-sans);
     color: var(--text);
-    background-color: var(--bg);
+    background: linear-gradient(
+        180deg,
+        var(--gradient-start) 0%,
+        var(--gradient-mid) var(--scroll-progress),
+        var(--gradient-end) 100%
+    );
+    background-attachment: fixed;
     line-height: 1.6;
-    transition: background-color 0.3s ease, color 0.3s ease;
+    transition: color 0.3s ease;
 }
 
 section {
