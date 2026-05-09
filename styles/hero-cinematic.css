@@ -59,7 +59,7 @@
 /* typography */
 
 .hero-text h1 {
-  font-size: clamp(2.2rem, 4vw, 3.6rem);
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
 
   line-height: .9;
 
@@ -72,9 +72,13 @@
 
 .hero-image {
   position: relative;
-
   transform: rotate(-1deg);
-
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.12),
+    0 0 40px rgba(214, 167, 122, 0.15);
+  transition: all 0.4s ease;
 }
 
 .hero-image::before {
@@ -95,14 +99,17 @@
 /* image breaks layout */
 
 .hero-image img {
-  width: 114%;
+  width: 122%;
 
   max-width: none;
 
-  border-radius: 28px;
+  border-radius: 16px;
 
   box-shadow:
     0 30px 80px rgba(60,37,24,.14);
+
+  display: block;
+  object-fit: cover;
 
 }
 
