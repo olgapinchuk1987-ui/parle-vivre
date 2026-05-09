@@ -169,4 +169,27 @@ if ('IntersectionObserver' in window) {
     });
 }
 
+// ============ INTERACTIVE LABELS ON IMAGES ============
+document.querySelectorAll('.label').forEach(label => {
+    // Handle click on touch devices
+    label.addEventListener('click', (e) => {
+        e.stopPropagation();
+        // Toggle visibility on touch
+        label.classList.toggle('active');
+        // Remove active state from siblings
+        label.parentElement.querySelectorAll('.label').forEach(sibling => {
+            if (sibling !== label) {
+                sibling.classList.remove('active');
+            }
+        });
+    });
+});
+
+// Close labels when clicking outside
+document.addEventListener('click', () => {
+    document.querySelectorAll('.label.active').forEach(label => {
+        label.classList.remove('active');
+    });
+});
+
 console.log('Parle & Vivre site loaded successfully!');

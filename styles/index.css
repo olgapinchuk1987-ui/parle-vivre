@@ -1102,3 +1102,119 @@ section:nth-child(even) {
     opacity: .6;
   }
 }
+
+/* ============ INTERACTIVE LABELS ON IMAGES ============ */
+.interactive-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.interactive-labels {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.label {
+    position: absolute;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.label[data-position="window"] {
+    left: 65%;
+    top: 25%;
+}
+
+.label[data-position="coffee"] {
+    left: 50%;
+    top: 60%;
+}
+
+.label[data-position="book"] {
+    left: 30%;
+    top: 50%;
+}
+
+.label[data-position="plant"] {
+    left: 25%;
+    top: 20%;
+}
+
+.label-trigger {
+    display: inline-block;
+    font-size: 1.2rem;
+    opacity: 0.6;
+    transition: all 0.2s ease;
+    animation: pulse 2s infinite;
+}
+
+.label:hover .label-trigger {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.label-tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-8px);
+    background: var(--text);
+    color: var(--bg);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.label:hover .label-tooltip {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-12px);
+}
+
+.label.active .label-trigger {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.label.active .label-tooltip {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-12px);
+}
+
+.label-phonetic {
+    display: block;
+    font-size: 0.75rem;
+    opacity: 0.8;
+    font-weight: 400;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+/* Mobile adaptation for labels */
+@media (max-width: 768px) {
+    .label-trigger {
+        font-size: 1rem;
+    }
+
+    .label-tooltip {
+        font-size: 0.75rem;
+        padding: 6px 10px;
+    }
+}
