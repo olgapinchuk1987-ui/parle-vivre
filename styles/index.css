@@ -1235,3 +1235,130 @@ section:nth-child(even) {
         padding: 6px 10px;
     }
 }
+
+/* ============ LEVEL TEST SECTION ============ */
+.level-test-section {
+    padding: 80px 20px;
+    background: var(--white);
+}
+
+.level-test-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.test-subtitle {
+    text-align: center;
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 60px;
+}
+
+.test-content {
+    background: var(--card);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.level-test-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.test-question {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.question-text {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text);
+    margin: 0;
+}
+
+.question-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    font-size: 0.95rem;
+}
+
+.option:hover {
+    background: rgba(214, 167, 122, 0.1);
+}
+
+.option input[type="radio"] {
+    margin-right: 10px;
+    cursor: pointer;
+    accent-color: var(--accent);
+}
+
+.btn-primary {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.test-result {
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(214, 167, 122, 0.1) 0%, rgba(214, 167, 122, 0.05) 100%);
+}
+
+.test-result.hidden {
+    display: none;
+}
+
+.result-content h3 {
+    font-size: 2rem;
+    color: var(--accent);
+    margin-bottom: 12px;
+    font-family: var(--font-serif);
+}
+
+.result-content p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.result-content .btn {
+    margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+    .level-test-section {
+        padding: 60px 16px;
+    }
+
+    .test-content {
+        padding: 24px;
+    }
+
+    .test-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 40px;
+    }
+
+    .question-text {
+        font-size: 1rem;
+    }
+
+    .result-content h3 {
+        font-size: 1.6rem;
+    }
+}
