@@ -1,3 +1,35 @@
+// ============ THEME TOGGLE (DARK MODE) ============
+const themeToggle = document.getElementById('themeToggle');
+const htmlElement = document.documentElement;
+
+// Load theme preference from localStorage on page load
+function initTheme() {
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    htmlElement.setAttribute('data-theme', savedTheme);
+    updateThemeIcon(savedTheme);
+}
+
+// Update button icon based on theme
+function updateThemeIcon(theme) {
+    themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+}
+
+// Toggle theme
+themeToggle.addEventListener('click', () => {
+    const currentTheme = htmlElement.getAttribute('data-theme');
+    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+
+    htmlElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+    updateThemeIcon(newTheme);
+});
+
+// Initialize theme on page load
+initTheme();
+
+// Add smooth transition for theme switch
+htmlElement.style.transition = 'background-color 0.3s ease, color 0.3s ease';
+
 // ============ INTERSECTION OBSERVER FOR FADE-IN ANIMATIONS ============
 const observerOptions = {
     threshold: 0.1,

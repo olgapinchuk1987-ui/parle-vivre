@@ -1,5 +1,5 @@
 :root {
-    /* Color Palette - Paris Aesthetic Premium */
+    /* Color Palette - Paris Aesthetic Premium (Light Mode) */
     --bg: #F6F1EB;
     --bg-alt: #EFE7DE;
     --card: #FAF7F3;
@@ -24,6 +24,19 @@
     --spacing-2xl: 2rem;
 }
 
+/* Dark Mode - "Вечер в Париже" */
+html[data-theme="dark"] {
+    --bg: #1a1613;
+    --bg-alt: #2a2319;
+    --card: #2d2620;
+    --accent: #E8A06F;
+    --accent-warm: #D99C5F;
+    --accent-dusty: #C9956B;
+    --text: #f5f1eb;
+    --text-secondary: #d4cfc8;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -39,10 +52,12 @@ body {
     color: var(--text);
     background-color: var(--bg);
     line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 section {
     background-color: var(--white);
+    transition: background-color 0.3s ease;
 }
 
 section:nth-child(even) {
