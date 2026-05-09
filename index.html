@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru" data-theme="light">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,7 +22,6 @@
                 <li><a href="#cards">Услуги</a></li>
                 <li><a href="#contact">Контакты</a></li>
             </ul>
-            <button class="theme-toggle" id="themeToggle" title="Переключить тему">☀️</button>
             <button class="nav-burger" id="navBurger">☰</button>
         </div>
     </nav>
@@ -151,78 +150,6 @@
                     <div class="card-content">
                         <h3>💬 Разговор</h3>
                         <p>Естественное общение в комфортной среде</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- БЛОК 3.7: ТЕСТ УРОВНЯ -->
-    <section class="level-test-section" id="level-test">
-        <div class="level-test-container">
-            <h2 class="section-title">Определи свой уровень</h2>
-            <p class="test-subtitle">5 быстрых вопросов — и узнаешь, с чего начать</p>
-
-            <div class="test-content fi">
-                <form id="levelTestForm" class="level-test-form">
-                    <!-- Вопрос 1 -->
-                    <div class="test-question">
-                        <p class="question-text">1. Как ты скажешь "Здравствуйте"?</p>
-                        <div class="question-options">
-                            <label class="option"><input type="radio" name="q1" value="0"> Не знаю (Начинающий)</label>
-                            <label class="option"><input type="radio" name="q1" value="1"> Bonjour (Базовый)</label>
-                            <label class="option"><input type="radio" name="q1" value="2"> Enchanté (Продвинутый)</label>
-                        </div>
-                    </div>
-
-                    <!-- Вопрос 2 -->
-                    <div class="test-question">
-                        <p class="question-text">2. Сколько дней в неделе?</p>
-                        <div class="question-options">
-                            <label class="option"><input type="radio" name="q2" value="0"> Не знаю</label>
-                            <label class="option"><input type="radio" name="q2" value="1"> Семь (septfois)</label>
-                            <label class="option"><input type="radio" name="q2" value="2"> Sept (семь)</label>
-                        </div>
-                    </div>
-
-                    <!-- Вопрос 3 -->
-                    <div class="test-question">
-                        <p class="question-text">3. Как заказать кофе?</p>
-                        <div class="question-options">
-                            <label class="option"><input type="radio" name="q3" value="0"> Не знаю фразу</label>
-                            <label class="option"><input type="radio" name="q3" value="1"> "Je veux un café"</label>
-                            <label class="option"><input type="radio" name="q3" value="2"> "Je prendrais un café, s'il vous plaît"</label>
-                        </div>
-                    </div>
-
-                    <!-- Вопрос 4 -->
-                    <div class="test-question">
-                        <p class="question-text">4. Ты понимаешь медленную французскую речь?</p>
-                        <div class="question-options">
-                            <label class="option"><input type="radio" name="q4" value="0"> Совсем нет</label>
-                            <label class="option"><input type="radio" name="q4" value="1"> Некоторые слова</label>
-                            <label class="option"><input type="radio" name="q4" value="2"> Большую часть</label>
-                        </div>
-                    </div>
-
-                    <!-- Вопрос 5 -->
-                    <div class="test-question">
-                        <p class="question-text">5. Можешь ли ты написать простое предложение?</p>
-                        <div class="question-options">
-                            <label class="option"><input type="radio" name="q5" value="0"> Нет</label>
-                            <label class="option"><input type="radio" name="q5" value="1"> "Je m'appelle..."</label>
-                            <label class="option"><input type="radio" name="q5" value="2"> Сложные предложения с грамматикой</label>
-                        </div>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary">Узнать мой уровень</button>
-                </form>
-
-                <div id="testResult" class="test-result hidden">
-                    <div class="result-content">
-                        <h3 id="resultLevel"></h3>
-                        <p id="resultDescription"></p>
-                        <button class="btn btn-primary" onclick="scrollToSection('#levels')">Смотреть программу</button>
                     </div>
                 </div>
             </div>
@@ -380,7 +307,6 @@
         </div>
     </footer>
 
-    <script src="scripts/parallax.js"></script>
     <script src="scripts/main.js"></script>
 </body>
 </html>
